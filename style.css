@@ -1,0 +1,62 @@
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#container{
+  display: flex;
+  justify-content: center;
+  align-items: center;/* Vertically centers content within the flex container */
+  width: auto;
+  height: auto;
+  margin-top:10%;
+  flex-direction: column;
+  gap:45px;
+  
+}
+
+#card {
+        width: 30%;
+        height: 350px;
+        background-color: #fff;
+        border:black 2px solid;
+        display: flex; /* Makes the card itself a flex container */
+        flex-direction: column; /* Stacks content within the card vertically */
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    
+
+#displayPassword{
+    height: 50px;
+    width: 400px;
+    border:blue solid 2px;
+    line-height: normal;
+    
+}
+
+
+     
+     
+    
+  
+
+
+#button{
+
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 150px;
+  height: 50px;
+}
+
